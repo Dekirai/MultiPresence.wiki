@@ -1,5 +1,5 @@
 Welcome to the MultiPresence wiki!  
-Here you can find out what exactly each presence shows.    
+Here you can find out what exactly each presence shows and which features it supports.    
 
 |Game|URL|
 |--|--|
