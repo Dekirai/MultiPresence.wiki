@@ -1,9 +1,9 @@
 ## Features
-- Full Main Story support
+- Full Main Story support, showing the current difficulty as small image
 - Full Extra Modes support (Separate Ways, The Mercenaries, Assignment Ada)
 - Shows the current weapon equiped
 - Shows the current room you are in (Only in Main Story & Separate Ways)
-- Room names are mostly taken from the official version of Resident Evil 4 VR, since it actually shows room names.
+- Room names are mostly taken from the official version of Resident Evil 4 VR, since it actually shows room names
 - The Mercenaries shows the current score, current character and current stage you are at
 
 ## Previews
