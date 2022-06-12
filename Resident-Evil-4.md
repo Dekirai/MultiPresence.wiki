@@ -7,4 +7,4 @@
 - The Mercenaries shows the current score, current character and current stage you are at
 
 ## Previews
-![Title Screen](https://i.imgur.com/LTbjCgc.png)![Main Campaign](https://i.imgur.com/TtgLuOT.png)![Separate Ways](https://i.imgur.com/9RH6qTN.png)![Assignment Ada](https://i.imgur.com/7QVWXDL.png)![The Mercenaries](https://i.imgur.com/soPfQCs.png)
+![Title Screen](https://i.imgur.com/LTbjCgc.png)![Main Campaign](https://i.imgur.com/4V57SDC.gif)![Separate Ways](https://i.imgur.com/9RH6qTN.png)![Assignment Ada](https://i.imgur.com/7QVWXDL.png)![The Mercenaries](https://i.imgur.com/soPfQCs.png)
