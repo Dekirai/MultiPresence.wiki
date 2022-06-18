@@ -3,4 +3,4 @@
 - Shows your current health
 
 ## Previews
-![Overworld](https://i.imgur.com/iZMINNi.png)![In Room](https://i.imgur.com/XPXdY3m.png)
+![Overworld](https://i.imgur.com/zh0hZaj.png)![In Room](https://i.imgur.com/XPXdY3m.png)
