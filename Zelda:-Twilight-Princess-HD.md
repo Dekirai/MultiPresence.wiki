@@ -6,7 +6,7 @@
 ## Previews
 ![Title Screen](https://i.imgur.com/NQKeC3z.png)![In-Game](https://i.imgur.com/2JIf2oi.png)![In-Game 2](https://i.imgur.com/Z3kHf5W.png)![In-Game 3](https://i.imgur.com/5twlhdb.gif)
 
-##Additional Information
+## Additional Information
 Room names might be very scuffed because I took 99% of the room names from here: [zeldatp.net](https://wiki.zeldatp.net/List_of_stages)
 
 ## To-Do
