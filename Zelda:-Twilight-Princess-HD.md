@@ -12,5 +12,4 @@ Room names might be very scuffed because I took 99% of the room names from here:
 ## To-Do
 Items listed _like this_ aren't 100% sure to be added
 - Adjust Room Names for better understanding
-- Retrieve a decent check if Link is currently human or wolf
 - _Remove or improve current health, add max health and other stuff_
