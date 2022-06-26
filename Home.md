@@ -4,6 +4,7 @@ Here you can find out what exactly each presence shows and which features it sup
 |--|--|
 |Kingdom Hearts Final Mix|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Final-Mix)|
 |Kingdom Hearts II Final Mix|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-II-Final-Mix)|
+|Kingdom Hearts Dream Drop Distance|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Dream-Drop-Distance)|
 |Mega Man 11|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-11)|
 |Resident Evil 4|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-4)|
 |Sonic Adventure 2|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Sonic-Adventure-2)|
