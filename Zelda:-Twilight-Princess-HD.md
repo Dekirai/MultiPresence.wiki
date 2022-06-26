@@ -9,6 +9,3 @@
 
 ## Additional Information
 🟣 indicates how many poe souls you have found.
-
-## To-Do
-Items listed _like this_ aren't 100% sure to be added
