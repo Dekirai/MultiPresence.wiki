@@ -8,4 +8,4 @@
 - The Mercenaries shows the current score, current character and current stage you are at
 
 ## Previews
-![Title Screen](https://kevin.s-ul.eu/FJpqB3UQ.png)![Main Campaign](https://kevin.s-ul.eu/x9wkpMJA.gif)![Separate Ways](https://kevin.s-ul.eu/VWQs89ZC.png)![Assignment Ada](https://kevin.s-ul.eu/iw9ogBAD.png)![The Mercenaries](https://kevin.s-ul.eu/LuIlJZNK.png)
+![Title Screen](https://kevin.s-ul.eu/FJpqB3UQ.png)![Main Campaign](https://kevin.s-ul.eu/kZZhEEr2.png)![Separate Ways](https://kevin.s-ul.eu/VWQs89ZC.png)![Assignment Ada](https://kevin.s-ul.eu/iw9ogBAD.png)![The Mercenaries](https://kevin.s-ul.eu/LuIlJZNK.png)
