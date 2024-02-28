@@ -1,10 +1,6 @@
 ## Features
-- Shows the current chapter
-- Shows the current room
+- Shows the current state (Main Menu, In a cutscene, Saving, booting game...)
+- Shows the current Chapter and Location
 
 ## Previews
-![Ingame](https://i.imgur.com/jZ2yhBP.png)
-
-## Additional Information
-It already shows the chapter and location even in main menu  
-I have not yet found an indicator for being in main menu
+![Ingame](https://i.imgur.com/rxDUi64.png)![Ingame](https://i.imgur.com/slfSCyW.png)![Ingame](https://i.imgur.com/06a1pz1.png)![Ingame](https://i.imgur.com/UwGwCNl.png)
