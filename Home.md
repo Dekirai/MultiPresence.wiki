@@ -10,6 +10,7 @@ Here you can find out what exactly each presence shows and which features it sup
 |Mega Man 11|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-11)|
 |Resident Evil 4|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-4)|
 |Resident Evil 5|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-5)|
+|Resident Evil 6|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-6)|
 |Sonic Adventure 2|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Sonic-Adventure-2)|
 |TY the Tasmanian Tiger|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/TY-the-Tasmanian-Tiger)|
 |Zelda: The Wind Waker HD|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Zelda:-The-Wind-Waker-HD)|
