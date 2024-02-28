@@ -8,7 +8,7 @@ Here you can find out what exactly each presence shows and which features it sup
 |Kingdom Hearts Birth by Sleep Final Mix|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Birth-by-Sleep-Final-Mix)|
 |Kingdom Hearts Dream Drop Distance|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Dream-Drop-Distance)|
 |Mega Man 11|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-11)|
-|Resident Evil 4|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-4)|
+|Resident Evil 4 (2005)|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-4)|
 |Resident Evil 5|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-5)|
 |Resident Evil 6|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-6)|
 |Sonic Adventure 2|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Sonic-Adventure-2)|
