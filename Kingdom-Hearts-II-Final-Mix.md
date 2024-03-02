@@ -5,4 +5,4 @@
 - Shows which difficulty you are playing on
 
 ## Previews
-![Title Screen](https://i.imgur.com/onTakJI.png)![In World](https://i.imgur.com/4pvRGyN.png)![Gummi Ship](https://i.imgur.com/VGxQFRW.png)
+![In World](https://i.imgur.com/3Z7cave.png)
