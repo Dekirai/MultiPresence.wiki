@@ -1,5 +1,5 @@
 ## Features
-- Only works for Raid Mode (Work in progress)
+- Only works for Raid Mode
 - Shows the current stage
 - Shows the current character and level
 
