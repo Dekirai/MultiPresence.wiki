@@ -9,4 +9,4 @@
 ![A](https://i.imgur.com/GMRAvnJ.png)![B](https://imgur.com/fOvkWGq.png)
 
 ## Additional information
-- Current Room won't be showed anymore, for privacy reasons
+- Current Room won't be shown when in a private room
