@@ -1,5 +1,3 @@
-# Blacklist
-
 To use the blacklist, you simply have to edit the blacklist.json file to your desire.  
 Once you have set a game to true, MultiPresence will no longer keep track of that game until you change it back to false.  
 If the blacklist.json file is not present in the same directory as MultiPresence.exe, every game will be detected as usual.    
