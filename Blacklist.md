@@ -29,4 +29,4 @@ Here is an example of the blacklist.json file on how it looks:
     "Zelda: Twilight Princess HD":false
 }
 ```
-You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16118595/blacklist.json)
+You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16118600/blacklist.json)
