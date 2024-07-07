@@ -1,8 +1,8 @@
 ## Features
-- Shows which mode you are currently playing
+- Shows the current mode
+- Shows the current room
 - Shows the current course as large asset
 - Shows how many players are in your room
-- Shows what character you are playing when ingame as small asset
 - Shows your nickname
 
 ## Previews
