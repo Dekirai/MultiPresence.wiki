@@ -12,7 +12,7 @@ Here is an example of the blacklist.json file on how it looks:
     "Kingdom Hearts Dream Drop Distance":false,
     "Kingdom Hearts Final Mix":false,
     "Kingdom Hearts II Final Mix":false,
-    "Kingdom Hearts III Final Mix":false,
+    "Kingdom Hearts III":false,
     "Mega Man 11":false,
     "Mega Man Battle Network 6: Cybeast Gregar":false,
     "Mega Man X: Command Mission":false,
