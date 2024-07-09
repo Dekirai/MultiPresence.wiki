@@ -14,6 +14,7 @@ Here is an example of the blacklist.json file on how it looks:
     "Kingdom Hearts II Final Mix":false,
     "Kingdom Hearts III":false,
     "Mega Man 11":false,
+    "Mega Man Battle Network 6: Cybeast Falzar":false,
     "Mega Man Battle Network 6: Cybeast Gregar":false,
     "Mega Man X: Command Mission":false,
     "Pangya Reborn":false,
@@ -29,4 +30,4 @@ Here is an example of the blacklist.json file on how it looks:
     "Zelda: Twilight Princess HD":false
 }
 ```
-You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16118600/blacklist.json)
+You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16144919/blacklist.json)
