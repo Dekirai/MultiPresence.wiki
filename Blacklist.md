@@ -8,6 +8,7 @@ Here is an example of the blacklist.json file on how it looks:
 
 ```json
 {
+    "AsobiSW":false,
     "Kingdom Hearts Birth by Sleep Final Mix":false,
     "Kingdom Hearts Dream Drop Distance":false,
     "Kingdom Hearts Final Mix":false,
@@ -16,9 +17,7 @@ Here is an example of the blacklist.json file on how it looks:
     "Mega Man 11":false,
     "Mega Man Battle Network 6: Cybeast Falzar":false,
     "Mega Man Battle Network 6: Cybeast Gregar":false,
-    "Mega Man X: Command Mission":false,
     "Pangya Reborn":false,
-    "Ratchet: Deadlocked":false,
     "Resident Evil":false,
     "Resident Evil 4 (2005)":false,
     "Resident Evil 5":false,
@@ -30,4 +29,5 @@ Here is an example of the blacklist.json file on how it looks:
     "Zelda: Twilight Princess HD":false
 }
 ```
-You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16144919/blacklist.json)
+You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16325834/blacklist.json)
+
