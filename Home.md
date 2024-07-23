@@ -1,4 +1,5 @@
-Here you can find out what exactly each presence shows and which features it supports.    
+Here you can find out what exactly each presence shows and which features it supports.   
+Wanna see which game supports english/german? Check [here](https://github.com/Dekirai/MultiPresence/wiki/Blacklist). 
 
 |Game|URL|
 |--|--|
