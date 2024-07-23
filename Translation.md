@@ -1,4 +1,4 @@
-Here you can see which game supports either english and/or german language.  
+Here you can see which game supports english and/or german language.  
 
 |Game|English|German|
 |--|--|--|
