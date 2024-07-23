@@ -5,7 +5,7 @@ Here you can see which game supports either english and/or german language.
 |asobiSW|✔️|❌|
 |Kingdom Hearts Final Mix|✔️|❌|
 |Kingdom Hearts II Final Mix|✔️|✔️|
-|Kingdom Hearts III|✔️|✔️|
+|Kingdom Hearts III|✔️|✔️ (WIP)|
 |Kingdom Hearts Birth by Sleep Final Mix|✔️|❌|
 |Kingdom Hearts Dream Drop Distance|✔️|❌|
 |Mega Man 11|✔️|❌|
