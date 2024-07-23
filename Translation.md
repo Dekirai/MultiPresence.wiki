@@ -1,0 +1,22 @@
+Here you can see which game supports either english and/or german language.  
+
+|Game|English|German|
+|--|--|--|
+|asobiSW|✔️|❌|
+|Kingdom Hearts Final Mix|✔️|❌|
+|Kingdom Hearts II Final Mix|✔️|✔️|
+|Kingdom Hearts III|✔️|✔️|
+|Kingdom Hearts Birth by Sleep Final Mix|✔️|❌|
+|Kingdom Hearts Dream Drop Distance|✔️|❌|
+|Mega Man 11|✔️|❌|
+|Mega Man Battle Network 6|✔️|❌|
+|Pangya Reborn|✔️|❌|
+|Resident Evil|✔️|❌|
+|Resident Evil 4 (2005)|✔️|❌|
+|Resident Evil 5|✔️|❌|
+|Resident Evil 6|✔️|❌|
+|Resident Evil Revelations 2|✔️|❌|
+|Sonic Adventure 2|✔️|❌|
+|TY the Tasmanian Tiger|✔️|❌|
+|Zelda: The Wind Waker HD|✔️|❌|
+|Zelda: Twilight Princess HD|✔️|❌|
