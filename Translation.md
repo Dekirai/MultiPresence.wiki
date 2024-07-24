@@ -12,7 +12,7 @@ Here you can see which game supports english and/or german language.
 |Mega Man Battle Network 6|✔️|❌|
 |Pangya Reborn|✔️|❌|
 |Resident Evil|✔️|❌|
-|Resident Evil 4 (2005)|✔️|❌|
+|Resident Evil 4 (2005)|✔️|❌ (WIP)|
 |Resident Evil 5|✔️|❌|
 |Resident Evil 6|✔️|❌|
 |Resident Evil Revelations 2|✔️|❌|
