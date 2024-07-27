@@ -8,6 +8,8 @@ Wanna see which game supports english/german? Check [here](https://github.com/De
 |Kingdom Hearts III|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-III)|
 |Kingdom Hearts Birth by Sleep Final Mix|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Birth-by-Sleep-Final-Mix)|
 |Kingdom Hearts Dream Drop Distance|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Dream-Drop-Distance)|
+|Marvel's Spider-Man Remastered|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Marvel's-Spider%E2%80%90Man-Remastered)|
+|Marvel's Spider-Man: Miles Morales|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Marvel's-Spider%E2%80%90Man:-Miles-Morales)|
 |Mega Man 11|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-11)|
 |Mega Man Battle Network 6|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-Battle-Network-6)|
 |Pangya Reborn|[Wiki](https://github.com/Dekirai/MultiPresence/wiki/Pangya-Reborn)|
