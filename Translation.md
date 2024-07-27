@@ -8,6 +8,8 @@ Here you can see which game supports english and/or german language.
 |Kingdom Hearts III|✔️|✔️ (WIP)|
 |Kingdom Hearts Birth by Sleep Final Mix|✔️|❌|
 |Kingdom Hearts Dream Drop Distance|✔️|❌|
+|Marvel's Spider-Man Remastered|✔️|❌|
+|Marvel's Spider-Man: Miles Morales|✔️|❌|
 |Mega Man 11|✔️|❌|
 |Mega Man Battle Network 6|✔️|❌|
 |Pangya Reborn|✔️|❌|
