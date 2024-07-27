@@ -19,6 +19,6 @@ Here you can see which game supports english and/or german language.
 |Resident Evil 6|✔️|❌|
 |Resident Evil Revelations 2|✔️|❌|
 |Sonic Adventure 2|✔️|❌|
-|TY the Tasmanian Tiger|✔️|❌|
+|TY the Tasmanian Tiger|✔️|✔️|
 |Zelda: The Wind Waker HD|✔️|❌|
 |Zelda: Twilight Princess HD|✔️|❌|
