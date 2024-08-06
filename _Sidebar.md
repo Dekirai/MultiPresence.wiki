@@ -1,5 +1,6 @@
   * [Home](https://github.com/Dekirai/MultiPresence/wiki)
   * [Translations](https://github.com/Dekirai/MultiPresence/wiki/Translation)
+  * [Placeholders](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders)
   * Previews
     * [Kingdom Hearts Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Final-Mix)
     * [Kingdom Hearts II Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-II-Final-Mix)
