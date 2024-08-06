@@ -13,6 +13,7 @@
     * [Marvel's Spider-Man: Miles Morales](https://github.com/Dekirai/MultiPresence/wiki/Marvel's-Spider%E2%80%90Man:-Miles-Morales)
     * [Mega Man 11](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-11)
     * [Mega Man Battle Network 6](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-Battle-Network-6)
+    * [Overwatch 2](https://github.com/Dekirai/MultiPresence/wiki/Overwatch-2)
     * [Pangya Reborn](https://github.com/Dekirai/MultiPresence/wiki/Pangya-Reborn)
     * [Resident Evil](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil)
     * [Resident Evil 4 (2005)](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-4)
