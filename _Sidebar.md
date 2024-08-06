@@ -4,6 +4,7 @@
   * [Config](https://github.com/Dekirai/MultiPresence/wiki/Config)
   * [Placeholders](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders)
   * Previews
+    * [Final Fantasy VII Remake](https://github.com/Dekirai/MultiPresence/wiki/Final-Fantasy-VII-Remake)
     * [Kingdom Hearts Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Final-Mix)
     * [Kingdom Hearts II Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-II-Final-Mix)
     * [Kingdom Hearts III](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-III)
