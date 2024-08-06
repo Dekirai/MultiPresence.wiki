@@ -14,6 +14,12 @@ A list of placeholders for each game can be found [here](https://github.com/Deki
                "State": "Playing as {character}"
            }
        },
+       "Final Fantasy VII Remake": {
+           "Default": {
+               "Details": "HP: {hp}/{maxhp} | MP: {mp}/{maxmp}",
+               "State": "Lv. {level}"
+           }
+       },
        "Kingdom Hearts Birth by Sleep Final Mix": {
            "Default": {
                "Details": "Lv. {level} ({difficulty})",
@@ -78,6 +84,12 @@ A list of placeholders for each game can be found [here](https://github.com/Deki
            "In_Battle": {
                "Details": "HP: {hp_battle}/{maxhp_battle}",
                "State": "{location} (In Battle)"
+           }
+       },
+       "Overwatch": {
+           "Default": {
+               "Details": "41639699",
+               "State": ""
            }
        },
        "Pangya Reborn": {
