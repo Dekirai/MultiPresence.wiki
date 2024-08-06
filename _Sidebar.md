@@ -1,7 +1,7 @@
   * [Home](https://github.com/Dekirai/MultiPresence/wiki)
   * [Translations](https://github.com/Dekirai/MultiPresence/wiki/Translation)
   * [Blacklist](https://github.com/Dekirai/MultiPresence/wiki/Blacklist)
-  * [Config](https://github.com/Dekirai/MultiPresence/blob/main/Placeholders/%5BPRE-MADE%20CONFIG%5D.md)
+  * [Config](https://github.com/Dekirai/MultiPresence/wiki/Config)
   * [Placeholders](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders)
   * Previews
     * [Kingdom Hearts Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Final-Mix)
