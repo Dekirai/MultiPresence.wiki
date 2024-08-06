@@ -1,5 +1,3 @@
-# Config
-
 Here is a working config.json file.  
 You can either copy and paste this code into a newly created file called config.json or download it [here](https://github.com/user-attachments/files/16415956/config.json).  
 You can also remove any games you don't want in this file to keep it cleaner, you don't need to have everything in there.  
