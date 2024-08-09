@@ -3,13 +3,13 @@
   * [Blacklist](https://github.com/Dekirai/MultiPresence/wiki/Blacklist)
   * [Config](https://github.com/Dekirai/MultiPresence/wiki/Config)
   * [Placeholders](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders)
-  * Previews
+  * Games
     * [Final Fantasy VII Remake](https://github.com/Dekirai/MultiPresence/wiki/Final-Fantasy-VII-Remake)
+    * [Kingdom Hearts Birth by Sleep](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Birth-by-Sleep-Final-Mix)
+    * [Kingdom Hearts Dream Drop Distance](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Dream-Drop-Distance)
     * [Kingdom Hearts Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Final-Mix)
     * [Kingdom Hearts II Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-II-Final-Mix)
     * [Kingdom Hearts III](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-III)
-    * [Kingdom Hearts Birth by Sleep](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Birth-by-Sleep-Final-Mix)
-    * [Kingdom Hearts Dream Drop Distance](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Dream-Drop-Distance)
     * [Marvel's Spider-Man Remastered](https://github.com/Dekirai/MultiPresence/wiki/Marvel's-Spider%E2%80%90Man-Remastered)
     * [Marvel's Spider-Man: Miles Morales](https://github.com/Dekirai/MultiPresence/wiki/Marvel's-Spider%E2%80%90Man:-Miles-Morales)
     * [Mega Man 11](https://github.com/Dekirai/MultiPresence/wiki/Mega-Man-11)
