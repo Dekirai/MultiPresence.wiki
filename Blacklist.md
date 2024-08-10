@@ -9,6 +9,7 @@ Here is an example of the blacklist.json file on how it looks:
 ```json
 {
    "AsobiSW":false,
+   "CRISIS CORE –FINAL FANTASY VII– REUNION":false,
    "Final Fantasy VII Remake":false,
    "Kingdom Hearts Birth by Sleep Final Mix":false,
    "Kingdom Hearts Dream Drop Distance":false,
@@ -33,5 +34,7 @@ Here is an example of the blacklist.json file on how it looks:
    "Zelda: Twilight Princess HD":false
 }
 ```
-You can download the file here: [blacklist.json](https://github.com/user-attachments/files/16511433/blacklist.json)
+You can download the file here: 
+[blacklist.json](https://github.com/user-attachments/files/16569637/blacklist.json)
+
 
