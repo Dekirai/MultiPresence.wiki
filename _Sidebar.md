@@ -4,6 +4,7 @@
   * [Config](https://github.com/Dekirai/MultiPresence/wiki/Config)
   * [Placeholders](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders)
   * Games
+    * [Crisis Core -Final Fantasy VII-](https://github.com/Dekirai/MultiPresence/wiki/Crisis-Core-%E2%80%90Final-Fantasy-VII%E2%80%90-Reunion)
     * [Final Fantasy VII Remake](https://github.com/Dekirai/MultiPresence/wiki/Final-Fantasy-VII-Remake)
     * [Kingdom Hearts Birth by Sleep Final Mix](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Birth-by-Sleep-Final-Mix)
     * [Kingdom Hearts Dream Drop Distance](https://github.com/Dekirai/MultiPresence/wiki/Kingdom-Hearts-Dream-Drop-Distance)
