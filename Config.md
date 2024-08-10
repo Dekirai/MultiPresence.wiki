@@ -1,5 +1,6 @@
 Here is a working config.json file.  
-You can either copy and paste this code into a newly created file called config.json or download it here: [config.json](https://github.com/user-attachments/files/16511423/config.json)  
+You can either copy and paste this code into a newly created file called config.json or download it here: [config.json](https://github.com/user-attachments/files/16569633/config.json)  
+
 You can also remove any games you don't want in this file to keep it cleaner, you don't need to have everything in there.  
 For example, if you only want to play Kingdom Hearts II, you can remove everything but Kingdom Hearts II.  
 Note that the file is not required for MultiPresence to work, it's just optional so that users can edit the details and state to their liking.  
@@ -14,10 +15,20 @@ A list of placeholders for each game can be found [here](https://github.com/Deki
                "State": "Playing as {character}"
            }
        },
+       "CRISIS CORE –FINAL FANTASY VII– REUNION": {
+           "Default": {
+               "Details": "Lv. {level} ({difficulty})",
+               "State": "HP: {hp}/{maxhp} | MP: {mp}/{maxmp}"
+           },
+           "Mission": {
+               "Details": "[In Mission] Lv. {level} ({difficulty})",
+               "State": "HP: {hp_mission}/{maxhp_mission} | MP: {mp_mission}/{maxmp_mission}"
+           }
+       },
        "Final Fantasy VII Remake": {
            "Default": {
                "Details": "HP: {hp}/{maxhp} | MP: {mp}/{maxmp}",
-               "State": "Lv. {level}"
+               "State": "Level {level}"
            }
        },
        "Kingdom Hearts Birth by Sleep Final Mix": {
