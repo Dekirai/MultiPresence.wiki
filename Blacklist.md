@@ -35,6 +35,6 @@ Here is an example of the blacklist.json file on how it looks:
 }
 ```
 You can download the file here: 
-[blacklist.json](https://github.com/user-attachments/files/16569637/blacklist.json)
+[blacklist.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/main/MultiPresence/blacklist.json) (Right-Click > Save as..)
 
 
