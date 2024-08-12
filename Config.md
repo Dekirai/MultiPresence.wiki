@@ -1,5 +1,5 @@
 Here is a working config.json file.  
-You can either copy and paste this code into a newly created file called config.json or download it here: [config.json](https://github.com/user-attachments/files/16569633/config.json)  
+You can either copy and paste this code into a newly created file called config.json or download it here: [config.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/main/MultiPresence/config.json) (Right-Click -> Save as..)
 
 You can also remove any games you don't want in this file to keep it cleaner, you don't need to have everything in there.  
 For example, if you only want to play Kingdom Hearts II, you can remove everything but Kingdom Hearts II.  
