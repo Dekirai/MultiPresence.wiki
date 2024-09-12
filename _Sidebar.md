@@ -24,5 +24,6 @@
     * [Resident Evil Revelations 2](https://github.com/Dekirai/MultiPresence/wiki/Resident-Evil-Revelations-2)
     * [Sonic Adventure 2](https://github.com/Dekirai/MultiPresence/wiki/Sonic-Adventure-2)
     * [TY the Tasmanian Tiger](https://github.com/Dekirai/MultiPresence/wiki/TY-the-Tasmanian-Tiger)
+    * [Vampire Survivors](https://github.com/Dekirai/MultiPresence/wiki/Vampire-Survivors)
     * [Zelda: The Wind Waker HD](https://github.com/Dekirai/MultiPresence/wiki/Zelda:-The-Wind-Waker-HD)
     * [Zelda: Twilight Princess HD](https://github.com/Dekirai/MultiPresence/wiki/Zelda:-Twilight-Princess-HD)
