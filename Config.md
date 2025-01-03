@@ -99,7 +99,7 @@ A list of placeholders for each game can be found [here](https://github.com/Deki
        },
        "Overwatch": {
            "Default": {
-               "Details": "<yourSteamID3>",
+               "Details": "",
                "State": ""
            }
        },
