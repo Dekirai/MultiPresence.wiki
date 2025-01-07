@@ -1,20 +1,16 @@
 Here is a working config.json file.  
-You can either copy and paste this code into a newly created file called config.json or download it here: [config.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/main/MultiPresence/config.json) (Right-Click -> Save as..)
+Download the pre-made file here: [config.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/main/MultiPresence/config.json) (Right-Click -> Save as..)
 
 You can also remove any games you don't want in this file to keep it cleaner, you don't need to have everything in there.  
 For example, if you only want to play Kingdom Hearts II, you can remove everything but Kingdom Hearts II.  
 Note that the file is not required for MultiPresence to work, it's just optional so that users can edit the details and state to their liking.  
-A list of placeholders for each game can be found [here](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders).
+A list of placeholders for each game can be found [here](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders).    
+
+Here is an example on how the file can look like
 
 ```json
 {
    "Games": {
-       "asobiSW": {
-           "Default": {
-               "Details": "{nickname} (Lv. {level})",
-               "State": "Playing as {character}"
-           }
-       },
        "CRISIS CORE –FINAL FANTASY VII– REUNION": {
            "Default": {
                "Details": "Lv. {level} ({difficulty})",
