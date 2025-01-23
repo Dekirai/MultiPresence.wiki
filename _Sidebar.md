@@ -1,5 +1,4 @@
   * [Home](https://github.com/Dekirai/MultiPresence/wiki)
-  * [Translations](https://github.com/Dekirai/MultiPresence/wiki/Translation)
   * [Blacklist](https://github.com/Dekirai/MultiPresence/wiki/Blacklist)
   * [Config](https://github.com/Dekirai/MultiPresence/wiki/Config)
   * [Placeholders](https://github.com/Dekirai/MultiPresence/tree/main/Placeholders)
