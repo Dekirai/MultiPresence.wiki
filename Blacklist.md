@@ -4,6 +4,9 @@ If the blacklist.json file is not present in the same directory as MultiPresence
 
 With every game update, I will also update this wiki containing the new games.
 
+You can download the file here: 
+[blacklist.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/refs/heads/main/MultiPresence/blacklist.json) (Right-Click > Save as..)
+
 Here is an example of the blacklist.json file on how it looks: 
 
 ```json
@@ -33,7 +36,5 @@ Here is an example of the blacklist.json file on how it looks:
    "Zelda: Twilight Princess HD":false
 }
 ```
-You can download the file here: 
-[blacklist.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/main/MultiPresence/blacklist.json) (Right-Click > Save as..)
 
 
