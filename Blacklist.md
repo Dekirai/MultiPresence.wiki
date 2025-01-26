@@ -8,7 +8,6 @@ Here is an example of the blacklist.json file on how it looks:
 
 ```json
 {
-   "AsobiSW":false,
    "CRISIS CORE –FINAL FANTASY VII– REUNION":false,
    "Final Fantasy VII Remake":false,
    "Kingdom Hearts Birth by Sleep Final Mix":false,
