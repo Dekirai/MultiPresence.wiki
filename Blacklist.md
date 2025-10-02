@@ -2,8 +2,6 @@ To use the blacklist, you simply have to edit the blacklist.json file to your de
 Once you have set a game to true, MultiPresence will no longer keep track of that game until you change it back to false.  
 If the blacklist.json file is not present in the `Asset`-Folder, every game will be detected as usual.    
 
-With every game update, I will also update this wiki containing the new games.
-
 You can download the file here: 
 [blacklist.json](https://raw.githubusercontent.com/Dekirai/MultiPresence/refs/heads/main/MultiPresence/blacklist.json) (Right-Click > Save as..)
 
