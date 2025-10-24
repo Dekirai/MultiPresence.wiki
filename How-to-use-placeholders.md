@@ -3,6 +3,7 @@ Placeholders are specific strings that get replaced with values read from the ga
 So for example if I am playing Devil May Cry 3 and I use `{maxhealth}` as a placeholder it would display my current max health that I have in the game
 # How to set up placeholders
 First, make sure you have a folder named "Config" at this location -> `../MultiPresence/Assets/Config/`  
+If you do not have such folder, please download the latest [Config.zip](https://github.com/Dekirai/MultiPresence/raw/refs/heads/main/Config.zip) and paste the "Config" folder into the "Assets" folder.  
 In said folder there should be many .json files for each game MultiPresence supports.  
 If you don't care about all the games you can just delete the ones you don't need or don't want to change
 # How to actually use it
